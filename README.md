@@ -1,6 +1,7 @@
-# AI Command Center
+[![AI Command Center — Projetos, prazos e decisões](assets/banner.webp)](https://marciosilva34.github.io/ai-command-center-showcase/)
 
-**Gestão de projetos, indicadores e continuidade do trabalho com IA**  
+**[Abrir demonstração no navegador](https://marciosilva34.github.io/ai-command-center-showcase/)** · [Ver o código da simulação](demonstracao.html)
+
 [Marcio Silva](https://github.com/MarcioSilva34) · [LinkedIn](https://www.linkedin.com/in/marcio-silva-a21938124/)
 
 Quando volto a um projeto depois de trabalhar com diferentes ferramentas de IA, quero saber o que ficou pendente, qual prazo venceu e o que fazer em seguida. Comecei o AI Command Center para reunir esse contexto em um só lugar.
@@ -9,11 +10,17 @@ A primeira entrega concentra a gestão dos projetos e o acompanhamento de prazos
 
 ## Experimente o painel em um minuto
 
-**[Baixe a demonstração interativa](https://github.com/MarcioSilva34/ai-command-center-showcase/raw/refs/heads/main/demonstracao.html)** e abra o arquivo HTML no navegador. Funciona sem conta, instalação ou conexão com o banco. O [código da simulação](demonstracao.html) está disponível para leitura.
+[Abra o painel](https://marciosilva34.github.io/ai-command-center-showcase/) ou [baixe o HTML para usar offline](https://github.com/MarcioSilva34/ai-command-center-showcase/raw/refs/heads/main/demonstracao.html). A simulação funciona sem conta e sem conexão com o banco de dados.
+
+[![Carteira com cinco projetos fictícios, quatro na carteira e um arquivado](assets/painel.jpg)](https://marciosilva34.github.io/ai-command-center-showcase/)
 
 1. Restaure o projeto **Vistoria**. Ele retorna com o prazo anterior e sem próxima ação definida.
 2. Mude o status de Vistoria para **Concluído**. Observe quais indicadores mudam.
 3. Clique em **Reiniciar exemplo** para voltar à situação inicial.
+
+**Depois de restaurar Vistoria**
+
+![O painel mostra cinco projetos na carteira, dois vencidos e dois sem próxima ação](assets/restaurado.jpg)
 
 | Momento | Na carteira | Arquivados | Vencidos | Sem próxima ação |
 | --- | ---: | ---: | ---: | ---: |
